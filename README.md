@@ -115,8 +115,6 @@ file formats, checksums, privacy notes, and release status. Do not remove or
 rewrite individual examples without creating a separately identified dataset
 version, since that changes benchmark contents and scores.
 
-## Licensing
+## Data Licensing
 
-No code or dataset license has been selected in this staging copy. Add the
-appropriate license files before treating the GitHub repository as an open
-source release. Code and Human-test data may require different licenses.
+Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license. (License URL: https://creativecommons.org/licenses/by-sa/4.0/)
