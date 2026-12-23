@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gecflow-c"
+version = "0.1.0"
+description = "Source-constrained n-gram speculative decoding integration for vLLM"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+  "vllm==0.11.0",
+  "transformers==4.57.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
